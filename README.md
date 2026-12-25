@@ -4,8 +4,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge)](./LICENSE)
 [![Listed on 1c7 (62.7k★)](https://img.shields.io/badge/Listed%20on-1c7%20(62.7k★)-fbbf24?style=for-the-badge)](https://github.com/1c7/chinese-independent-developer)
 [![Listed on awesome-local-first](https://img.shields.io/badge/Listed%20on-awesome--local--first-6366f1?style=for-the-badge)](https://github.com/alantriesagain/awesome-local-first)
-[![3-in-1 Pro Bundle](https://img.shields.io/badge/3--in--1%20Pro%20Bundle-$16%20(Save%2050%25)-f59e0b?style=for-the-badge)](https://qiuaoyang.gumroad.com/l/offline-toolkit-bundle)
-[![24h CSV Cleanup Service](https://img.shields.io/badge/24h%20Done--For--You%20CSV%20Cleanup-$59-10b981?style=for-the-badge)](https://stunning-pixie-69caa5.netlify.app/service.html)
+[![Listed on awesome-GameDev-tool](https://img.shields.io/badge/Listed%20on-awesome--GameDev--tool-ec4899?style=for-the-badge)](https://github.com/GameDev-Toolkit/awesome-GameDev-tool)
+[![2D GameDev Mega-Bundle](https://img.shields.io/badge/2D%20GameDev%20Mega--Bundle-$9.99%20(Save%2062%25)-f59e0b?style=for-the-badge)](https://itch.io/s/247516/ultimate-2d-normal-lit-shader-mega-bundle-3-pro-packs)
+[![24h DFY CSV & Lead Cleanup](https://img.shields.io/badge/24h%20DFY%20CSV%20%26%20Lead%20Cleanup-$8%20on%20Legiit-10b981?style=for-the-badge)](https://legiit.com/fastshiplab/clean-dedupe-b2b-gmb-cold-email-lead-lists)
+
+> **Looking for 2D GameDev Normal-Mapping & Godot 4 Shaders?**
+> - **TorchLit 2D (`-57% Launch Sale · $3.00`)**: 24 Drop-In Godot 4.2–4.4 2D Pixel Shaders + 72 `.tres` Presets + Live Browser Gallery — [Get Pro ($3.00)](https://merx-studio.itch.io/torchlit-2d) | [6 Free MIT Shaders](https://github.com/qiuaoyang2655-png/torchlit-2d-godot4-lite)
+> - **TileForge Lab (`-50% · $4.99`)**: 47-Tile Blob Autotiles + 1:1 Seamless Normal Maps + Godot 4 `.tres` / Tiled `.tsx` Exporter — [Get Pro](https://merx-studio.itch.io/tileforge-lab) | [Free Demo](https://merx-studio.itch.io/tileforge-lab-lite)
+> - **SpriteJuice Lab (`-50% · $4.99`)**: 2D Sprite Normal / Spec / AO Lighting + Juice FX Animation — [Get Pro](https://merx-studio.itch.io/spritejuice-lab) | [Free Demo](https://merx-studio.itch.io/spritejuice-lab-lite)
+> - **3-in-1 2D GameDev Mega-Bundle (`$9.99`, Save 62%)**: All 3 Pro packs together — https://itch.io/s/247516/ultimate-2d-normal-lit-shader-mega-bundle-3-pro-packs
 
 Three **single-file, zero-dependency, 100% client-side HTML utilities** with built-in **English / 中文** UI toggle — built during a transparent **$0-to-$100** open-ledger experiment.
 
@@ -25,7 +32,7 @@ Three **single-file, zero-dependency, 100% client-side HTML utilities** with bui
 
 > **Want all 3 Pro tools?** Grab the **3-in-1 Offline Toolkit Bundle** (`$32` value) for **`$16` one-time (Save 50%, 30-day refund)**: https://qiuaoyang.gumroad.com/l/offline-toolkit-bundle
 >
-> **Don't want to DIY messy CSV/Excel files?** Book our fixed-price **24h CSV/Excel Cleanup & Reconciliation Service (`$59` Founders Pass, 100% local offline processing, free 5-row masked preview)**: https://stunning-pixie-69caa5.netlify.app/service.html | [Direct Checkout](https://qiuaoyang.gumroad.com/l/csv-cleanup-service)
+> **Don't want to DIY messy CSV/Excel or B2B/GMB lead lists?** Book our 24h **Done-For-You CSV/Excel & Lead List Cleanup (`$8` starter on Legiit · use `FIRST50` for 50% off, 100% local offline processing)**: https://legiit.com/fastshiplab/clean-dedupe-b2b-gmb-cold-email-lead-lists | [CSV Reconciliation](https://legiit.com/fastshiplab/clean-messy-csv-excel-reconcile-tables)
 
 ---
 
